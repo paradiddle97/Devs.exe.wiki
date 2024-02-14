@@ -14,7 +14,7 @@
 * [fillButton function](https://github.com/N13L5A97/Devs.exe/wiki/fillButton-function)
 * [Giving user a random position each refreshing](https://github.com/N13L5A97/Devs.exe/wiki/Giving-user-a-random-position-each-refreshing)
 * [Random position view](https://github.com/N13L5A97/Devs.exe/wiki/Random-position-view)
-* [z-index for each view](https://github.com/N13L5A97/Devs.exe/wiki/z-index-for-each-view)
+* [z-index for each view](https://github.com/N13L5A97/Devs.exe/wiki/z%E2%80%90index-for-each-view)
 * [Clicked effect](https://github.com/N13L5A97/Devs.exe/wiki/Clicked-effect)
 
 
