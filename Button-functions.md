@@ -35,6 +35,8 @@ closeButton.addEventListener("click", () => {
 ```
 
 
+***
+
 ## fillButton function
 
 We are creating a button like Windows95:
