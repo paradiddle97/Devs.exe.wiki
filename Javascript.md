@@ -1,5 +1,6 @@
 ## Data fetching for 1 person
 
+At first we wanted to know if fetching data from someones Github repository would work. So we started with creating a function for that. 
 To get Sena's data from GitHub, we fetch the link to Sena's json file in her repo with async await function.
 
 ````
