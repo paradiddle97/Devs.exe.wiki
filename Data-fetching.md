@@ -18,18 +18,6 @@ const senaData = async () => {
 When everyone had their data in their own info.json file we could fetch everyones data the same as we did for Sena:
 
 ```js
-// fetch Sena Data
-const senaData = async () => {
-    try {
-        const data = await fetch("https://raw.githubusercontent.com/Sensinki/web-app-from-scratch-2324/main/docs/assets/script/about.json").then((res) =>
-            res.json()
-        );
-        // console.log(data);
-        return data;
-    } catch (error) {
-        console.error("Error fetching data:", error);
-    }
-};
 
 // fetch Fayaaz Data
 const fayaazData = async () => {
