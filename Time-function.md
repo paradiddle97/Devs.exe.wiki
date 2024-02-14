@@ -18,6 +18,10 @@ We put this together and add a ":" in the middle to make a digital clock.
 
 For the date, we used:
 `const options = { year: 'numeric', month: 'numeric', day: 'numeric' };`
+With this we are calling the:
+- Year
+- Month
+- Day
 By writing 'numeric' instead of 'long', the date will be written in a number, for example /02/ and not Februari.
 
 To have the correct alignment that we in europe use, we used: `const dateString = now.toLocaleDateString('en-NL', options);
