@@ -1,0 +1,1 @@
+Giving user a random position each refreshing
