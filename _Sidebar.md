@@ -7,7 +7,7 @@
 ## [HTML & CSS ⌨️](https://github.com/N13L5A97/Devs.exe/wiki/HTML-&-CSS)
 
 ## Javascript ⚙️
-* [Data fetching](https://github.com/N13L5A97/Devs.exe/wiki/Data-fetching-for-1-person)
+* [Data fetching](https://github.com/N13L5A97/Devs.exe/wiki/Data-fetching)
 * [HTML elements creation](https://github.com/N13L5A97/Devs.exe/wiki/HTML-elements-creation)
 * [closeButton function](https://github.com/N13L5A97/Devs.exe/wiki/closeButton-function)
 * [fillButton function](https://github.com/N13L5A97/Devs.exe/wiki/fillButton-function)
