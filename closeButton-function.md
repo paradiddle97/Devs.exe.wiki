@@ -1,6 +1,8 @@
 We are creating a button like Windows95:
-
 ![close](https://github.com/N13L5A97/Devs.exe/blob/main/assets/closeButton.png)
+
+
+After clicking this button on the top right of the window view, the user will no longer see the window. We used the following code to do this.
 
 Here we are creating a button element in HTML:
 ```JS
