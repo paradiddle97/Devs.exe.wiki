@@ -1,0 +1,8 @@
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all
+- https://www.sitepoint.com/community/t/onclick-bring-element-to-front-but-keep-in-stacking-order/388756
+- https://codesandbox.io/p/sandbox/random-position-ne6py?file=%2Fsrc%2FApp.js
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML
+- https://www.google.com/url?sa=i&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AWindows_95_stacked_logo.svg&psig=AOvVaw0-7q74uZlkfQ50YRcDyK6u&ust=1708032587723000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCJDtyrDjq4QDFQAAAAAdAAAAABAR
