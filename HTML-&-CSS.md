@@ -153,8 +153,8 @@ In the css make sure the elements of the icon are placed below each other with d
 }
 ```
 
-The icon ended up looking like this:
-![icon of Sena](https://github.com/N13L5A97/Devs.exe/blob/main/docs/senaIcon.png)
+<p>The icon ended up looking like this:</p>
+<img src="https://github.com/N13L5A97/Devs.exe/blob/main/docs/senaIcon.png" alt="">
 
 ### Window Element
 
