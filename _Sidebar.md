@@ -9,8 +9,7 @@
 ## Javascript ⚙️
 * [Data fetching](https://github.com/N13L5A97/Devs.exe/wiki/Data-fetching)
 * [HTML elements creation](https://github.com/N13L5A97/Devs.exe/wiki/HTML-elements-creation)
-* [closeButton function](https://github.com/N13L5A97/Devs.exe/wiki/closeButton-function)
-* [fillButton function](https://github.com/N13L5A97/Devs.exe/wiki/fillButton-function)
+* [closeButton function](https://github.com/N13L5A97/Devs.exe/wiki/Button-functions)
 * [Giving user a random position each refreshing](https://github.com/N13L5A97/Devs.exe/wiki/Giving-user-a-random-position-each-refreshing)
 * [Random position view](https://github.com/N13L5A97/Devs.exe/wiki/Random-position-view)
 * [z-index for each view](https://github.com/N13L5A97/Devs.exe/wiki/z%E2%80%90index-for-each-view)
