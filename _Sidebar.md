@@ -1,4 +1,4 @@
-## [Concept ✨](https://github.com/N13L5A97/Devs.exe/wiki/Concept)
+## [Home ✨](https://github.com/N13L5A97/Devs.exe/wiki)
 * [Idea Generation ✨](https://github.com/N13L5A97/Devs.exe/wiki/Concept)
 * [Concept ✨](https://github.com/N13L5A97/Devs.exe/wiki/Concept)
 * [Requirements ✨](https://github.com/N13L5A97/Devs.exe/wiki/Requirements)
