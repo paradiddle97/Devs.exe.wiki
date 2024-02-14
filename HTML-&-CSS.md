@@ -1,4 +1,3 @@
-# HTML & CSS
 
 The first part of creating the page was pretty easy. Windows 95 has a solid greenish background with a grey bar at the bottom. So we started with making the desktop background first.
 
