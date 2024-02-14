@@ -6,7 +6,7 @@
 
 ## [HTML & CSS ⌨️](https://github.com/N13L5A97/Devs.exe/wiki/HTML-&-CSS)
 
-## [Javascript ⚙️](https://github.com/N13L5A97/Devs.exe/wiki/Javascript)
+## Javascript ⚙️
 * [Data fetching for 1 person](https://github.com/N13L5A97/Devs.exe/wiki/Data-fetching-for-1-person)
 * [Data fetching for each person](https://github.com/N13L5A97/Devs.exe/wiki/Data-fetching-for-each-person)
 * [HTML elements creation](https://github.com/N13L5A97/Devs.exe/wiki/HTML-elements-creation)
