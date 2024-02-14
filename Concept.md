@@ -1,6 +1,8 @@
 # Our first idea
 Our first idea was Deck of Developers. What we aimed with this concept was to show everyone's own data on a card that is unique to them. Everyone gets their own card and we fill it with their own information via a json file.
 
+![wireframes](https://github.com/N13L5A97/Devs.exe/blob/main/assets/wiki-images/wireframe.jpeg)
+
 
 
 # What did we come up with?
