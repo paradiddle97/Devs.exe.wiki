@@ -93,3 +93,75 @@ createElements();
 Sena's view ended up looking like this:
 ![image of sena's view](https://github.com/N13L5A97/Devs.exe/blob/main/docs/senaView.png)
 
+
+## Combining Data 
+
+Now we can create an element for Sena, but we need to have a function that can create these elements for each team member it can find. Therefore we had to create a function to joint all the data into another array. This was pretty easy with the Promise all function. When we typed a comment with "// put members data in one array" Github Copilot created this function and it worked immediately. With this array we can create a forEach loop.
+
+```js
+// put members data in one array
+const combineFunction = async () => {
+    try {
+        const combinedData = await Promise.all([senaData(), nielsData(), aliData(), ufukData(), fayaazData()]);
+
+        console.log(combinedData);
+
+        return combinedData;
+    } catch (error) {
+        console.error("Error combining data:", error);
+    }
+};
+```
+
+## Elements for all the Members
+
+In this function we await the combined data function and tell it that for each member in that array we have to create the exact same elements we created for Sena.
+
+```js
+const createViewElements = async () => {
+    try {
+        const data = await combineFunction();
+        // console.log(data);
+
+        data.forEach((member) => {
+            const dataString = JSON.stringify(member, null, 2);
+
+       //create same elements as Sena
+}
+```
+
+Now we created a view element for all our team members but we also need an icon for everyone. This works exactly the same as creating a view but for the icon we need an article, an image, a paragraph. In these elements we will insert the avatar, and the name of the member and insert the elements into the main of the html.
+
+```js
+const createIcon = async () => {
+    try {
+        const data = await combineFunction();
+        // console.log(data[1].firstName);
+
+        data.forEach((member) => {
+            console.log(member.avatar_url);
+
+            const imgContainer = document.createElement("article");
+            imgContainer.classList.add("imgContainer");
+            imgContainer.id = member.firstName;
+
+            const avatar = document.createElement("img");
+            avatar.src = member.avatar_url;
+            avatar.alt = "avatar";
+            avatar.classList.add("avatar");
+
+            const fileName = document.createElement("p");
+            fileName.classList.add("fileName");
+            fileName.innerHTML = `${member.firstName}.exe`;
+
+            imgContainer.appendChild(avatar);
+            imgContainer.appendChild(fileName);
+
+            const main = document.querySelector("main");
+            main.appendChild(imgContainer);
+}
+```
+
+Now everyone has a icon and a view, the view is set to display none so we can enable the view when the icon is double clicked. The end result looks like this:
+
+![image of the home with icons](https://github.com/N13L5A97/Devs.exe/blob/main/docs/home.png)
